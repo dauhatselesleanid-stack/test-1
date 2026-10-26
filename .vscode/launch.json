@@ -2,6 +2,20 @@
   "version": "0.2.0",
   "configurations": [
     {
+      "type": "java",
+      "name": "Main",
+      "request": "launch",
+      "mainClass": "Main",
+      "projectName": "test-1_f7645324"
+    },
+    {
+      "type": "java",
+      "name": "Main(Strings)",
+      "request": "launch",
+      "mainClass": "${file}",
+      "cwd": "${fileDirname}"
+    },
+    {
       "name": "Lab 1: запуск Main (outDebug)",
       "type": "lldb",
       "request": "launch",
@@ -16,8 +30,8 @@
       "type": "lldb",
       "request": "launch",
       "args": [],
-      "cwd": "/Users/nghtgs/newmamka/test-1/Os-Laba-1/Another-idea",
-      "program": "/Users/nghtgs/newmamka/test-1/Os-Laba-1/Another-idea/build/Debug/outDebug"
+      "cwd": "/Users/nghtgs/My-Git-Hub/test-1/Projects/Os-Laba-1",
+      "program": "/Users/nghtgs/My-Git-Hub/test-1/Projects/Os-Laba-1/build/Debug/outDebug"
     }
   ]
 }

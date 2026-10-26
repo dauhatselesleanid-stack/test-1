@@ -3,11 +3,11 @@
 
 using namespace std;
 
-int LowerBound(const vector<int>& a, int x) {
-    int q = 0;
-    int r = a.size();
+size_t LowerBound(const vector<int>& a, int x) {
+    size_t q = 0;
+    size_t r = a.size();
     while (q < r) {
-        int k = (q + r) / 2;
+        size_t k = q + (r - q) / 2;
         if (x <= a[k]) {
             r = k;
         } else {
@@ -17,11 +17,11 @@ int LowerBound(const vector<int>& a, int x) {
     return q;
 }
 
-int UpperBound(const vector<int>& a, int x) {
-    int q = 0;
-    int r = a.size();
+size_t UpperBound(const vector<int>& a, int x) {
+    size_t q = 0;
+    size_t r = a.size();
     while (q < r) {
-        int k = (q + r) / 2;
+        size_t k = q + (r - q) / 2;
         if (x < a[k]) {
             r = k;
         } else {
@@ -35,11 +35,11 @@ int main() {
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
-    int n;
+    size_t n;
     cin >> n;
 
     vector<int> a(n);
-    for (int i = 0; i < n; ++i) {
+    for (size_t i = 0; i < n; ++i) {
         cin >> a[i];
     }
 
@@ -50,8 +50,8 @@ int main() {
         int x;
         cin >> x;
 
-        int l = LowerBound(a, x);
-        int r = UpperBound(a, x);
+        size_t l = LowerBound(a, x);
+        size_t r = UpperBound(a, x);
         
         int b = (l < n && a[l] == x) ? 1 : 0;
 
