@@ -1,6 +1,19 @@
 {
   "version": "0.2.0",
   "configurations": [
+    
+    {
+      "name": "(lldb) Запустить",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "Введите имя программы, например: ${workspaceFolder}/a.out",
+      "args": [],
+      "stopAtEntry": false,
+      "cwd": "${fileDirname}",
+      "environment": [],
+      "externalConsole": false,
+      "MIMode": "lldb"
+    },
     {
       "type": "java",
       "name": "Main",
@@ -26,12 +39,35 @@
       "preLaunchTask": "build all (lab 1)"
     },
     {
+      "name": "Lab 2: запуск Main (outDebug)",
+      "type": "lldb",
+      "request": "launch",
+      "program": "${workspaceFolder}/Projects/OS-Lab-2/outDebug",
+      "args": [],
+      "cwd": "${workspaceFolder}/Projects/OS-Lab-2",
+      "terminal": "integrated",
+      "preLaunchTask": "build: lab 2"
+    },
+    {
       "name": "C/C++ Runner: Debug Session",
       "type": "lldb",
       "request": "launch",
       "args": [],
-      "cwd": "/Users/nghtgs/My-Git-Hub/test-1/Projects/Os-Laba-1",
-      "program": "/Users/nghtgs/My-Git-Hub/test-1/Projects/Os-Laba-1/build/Debug/outDebug"
+      "cwd": "/Users/nghtgs/My-Git-Hub/test-1/Projects/Roads",
+      "program": "/Users/nghtgs/My-Git-Hub/test-1/Projects/Roads/build/Debug/outDebug"
+    },
+    {
+      "name": "C/C++: clang++ сборка и отладка активного файла",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${fileDirname}/${fileBasenameNoExtension}",
+      "args": [],
+      "stopAtEntry": false,
+      "cwd": "${fileDirname}",
+      "environment": [],
+      "externalConsole": false,
+      "MIMode": "lldb",
+      "preLaunchTask": "C/C++: clang сборка активного файла"
     }
   ]
 }

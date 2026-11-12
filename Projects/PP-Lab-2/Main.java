@@ -59,7 +59,6 @@ import java.util.regex.PatternSyntaxException;
                         timeList.add(parser.parse(t));
                         if (firstTime == null) firstTime = t;
                     } catch (java.text.ParseException e) {
-                        // некорректное время
                     }
                 }
             }
@@ -128,8 +127,8 @@ import java.util.regex.PatternSyntaxException;
 
 public class Main {
     public static void main(String[] args) {
-        try (BufferedReader br = new BufferedReader(new FileReader("PP-Lab-2/input.txt"));
-             BufferedWriter bw = new BufferedWriter(new FileWriter("PP-Lab-2/output.txt"))) {
+        try (BufferedReader br = new BufferedReader(new FileReader("Projects/PP-Lab-2/input.txt"));
+             BufferedWriter bw = new BufferedWriter(new FileWriter("Projects/PP-Lab-2/output.txt"))) {
             String text = br.readLine();
             String delimiters = br.readLine();
             if (text == null || delimiters == null) {

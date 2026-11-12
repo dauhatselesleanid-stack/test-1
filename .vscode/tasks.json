@@ -81,6 +81,67 @@
             "problemMatcher": []
         },
         {
+            "label": "build: minmax lib",
+            "type": "shell",
+            "command": "clang++",
+            "args": [
+                "-std=c++17",
+                "-g",
+                "-Wall",
+                "-dynamiclib",
+                "-o",
+                "libminmax.dylib",
+                "minmaxlib.cpp"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}/Projects/OS-Lab-2"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ]
+        },
+        {
+            "label": "build: lab 2",
+            "type": "shell",
+            "command": "clang++",
+            "args": [
+                "-std=c++17",
+                "-g",
+                "-Wall",
+                "-pthread",
+                "-o",
+                "outDebug",
+                "Main.cpp"
+            ],
+            "dependsOn": [
+                "build: minmax lib"
+            ],
+            "dependsOrder": "sequence",
+            "options": {
+                "cwd": "${workspaceFolder}/Projects/OS-Lab-2"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ]
+        },
+        {
+            "label": "run lab 2 in terminal",
+            "type": "shell",
+            "command": "./outDebug",
+            "dependsOn": [
+                "build: lab 2"
+            ],
+            "dependsOrder": "sequence",
+            "options": {
+                "cwd": "${workspaceFolder}/Projects/OS-Lab-2"
+            },
+            "presentation": {
+                "reveal": "always",
+                "panel": "dedicated"
+            },
+            "problemMatcher": []
+        },
+        {
             "type": "cppbuild",
             "label": "C/C++: clang сборка активного файла",
             "command": "/usr/bin/clang++",
