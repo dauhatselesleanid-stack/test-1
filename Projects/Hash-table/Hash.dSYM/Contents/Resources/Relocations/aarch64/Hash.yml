@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/nghtgs/My-Git-Hub/test-1/Projects/Hash-table/Hash'
+relocations:     []
+...

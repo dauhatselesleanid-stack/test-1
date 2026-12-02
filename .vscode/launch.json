@@ -2,11 +2,12 @@
   "version": "0.2.0",
   "configurations": [
     
+    
     {
       "name": "(lldb) Запустить",
       "type": "cppdbg",
       "request": "launch",
-      "program": "Введите имя программы, например: ${workspaceFolder}/a.out",
+      "program": "${workspaceFolder}/Os-Laba-3/main.cpp",
       "args": [],
       "stopAtEntry": false,
       "cwd": "${fileDirname}",
